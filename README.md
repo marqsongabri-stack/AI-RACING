@@ -5,7 +5,7 @@ Jogo de corrida no navegador em que um visitante corre contra um **agente inteli
 🔗 **Acesse:** https://SEU-USUARIO.github.io/NOME-DO-REPO/
 
 Projeto da disciplina de **Agentes Inteligentes**: Prof. Me. Sandro Silva Moreira (UniRV).
-Equipe: _Nome 1, Nome 2, Nome 3_
+Equipe: _Marqson Gbriel, Glener Freitas_
 
 ---
 
