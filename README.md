@@ -5,7 +5,7 @@ Jogo de corrida no navegador em que um visitante corre contra um **agente inteli
 🔗 **Acesse:** https://marqsongabri-stack.github.io/AI-RACING/
 
 Projeto da disciplina de **Agentes Inteligentes**: Prof. Me. Sandro Silva Moreira (UniRV).
-Equipe: _Marqson Gbriel, Glener Freitas_
+Equipe: _Marqson Gabriel, Glener Freitas_
 
 ---
 
