@@ -2,7 +2,8 @@
 
 Jogo de corrida no navegador em que um visitante corre contra um **agente inteligente que aprende sozinho a pilotar**, com um **engenheiro de corrida baseado em LLM** que analisa a corrida e recebe comandos em linguagem natural.
 
-🔗 **Acesse:** https://SEU-USUARIO.github.io/NOME-DO-REPO/
+🔗 **Acesse:** https://marqsongabri-stack.github.io/AI-RACING
+/
 
 Projeto da disciplina de **Agentes Inteligentes**: Prof. Me. Sandro Silva Moreira (UniRV).
 Equipe: _Marqson Gbriel, Glener Freitas_
